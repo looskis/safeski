@@ -1,9 +1,17 @@
-# safeski
+<h1>
+  <a name="safeski"></a>
+  <picture>
+    <source media="(max-width: 640px)" srcset="docs/brand/safeski-compact.jpg">
+    <img src="docs/brand/safeski.jpg" width="100%" alt="Safeski — Keep keys behind the chip.">
+  </picture>
+</h1>
 
 **Put the Mac's Secure Enclave in front of every credential on the machine.** SSH keys, git
 signing keys, API tokens, and cloud credentials live behind the chip, and each use goes through
 policy, an optional Touch ID prompt, and an audit log. One ad-hoc-signed binary, no Apple
 Developer account, no keychain.
+
+[**Install**](#install) · [Project status](#status) · [Commands](#commands) · [Documentation](#docs)
 
 ```bash
 git clone https://github.com/looskis/safeski && cd safeski
